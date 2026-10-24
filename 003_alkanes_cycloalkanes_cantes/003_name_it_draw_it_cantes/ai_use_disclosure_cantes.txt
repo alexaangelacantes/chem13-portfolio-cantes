@@ -1,0 +1,26 @@
+AI USE DISCLOSURE
+
+Course: CHEM 13 (Lecture)
+Assignment: Asynchronous Activity No. 3: Name It, Draw It: Two-Way IUPAC Nomenclature of Alkanes, Cycloalkanes and Haloalkanes
+Student Name: Alexa Angela L. Cantes
+
+
+1. AI TOOL USED
+
+Tool Name: ChatGPT (OpenAI)
+
+
+2. SPECIFIC APPLICATIONS AND WORKFLOW
+
+I utilized ChatGPT as a learning and software transition support tool in full alignment with the CHEM 13 syllabus parameters for the following tasks:
+
+- Tutorial Comprehension: I used ChatGPT to supplement and clarify the provided Alkane Quick-Start Tutorial found in Appendix C of the activity guidelines.
+
+- Software Transition Guidance: Because I was used to utilizing the Ketcher program from the previous activity, I prompted ChatGPT to serve as a guide for the initial steps of creating structures in The Alkane. The AI helped me navigate the structural differences between the two applications, ensuring I did not mistakenly treat The Alkane like Ketcher, given that their tools differ and structural outputs vary in key operational ways.
+
+
+3. INDEPENDENT VERIFICATION & ETHICAL COMPLIANCE
+
+As required by assignment policies, I independently executed all chemical reasoning and workflows. I performed all IUPAC naming determinations for Part A and all structural decoding workflows for Part B relying entirely on my own chemistry knowledge.
+
+I manually reviewed, evaluated, and checked all final outputs across the 20 digital naming cards. While The Alkane web application was utilized strictly as a validation checker tool to cross-reference my independently derived results, I remain entirely accountable for the final scientific and structural accuracy of the portfolio submitted within this repository.
