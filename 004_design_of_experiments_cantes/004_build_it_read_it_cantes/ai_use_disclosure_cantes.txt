@@ -1,0 +1,32 @@
+AI USE DISCLOSURE
+
+Course: CHEM 13 — Organic Chemistry (Lecture)
+Assignment: Asynchronous Activity No. 4: Build It, Read It: 2k Full Factorial Analysis of Organic Reactions with DOE Workbench
+Student Name/s: Alexa Angela L. Cantes and Edlene Nicole Malaga
+
+
+1. SOFTWARE AND AI TOOLS USED
+
+Course Software (Required):
+Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 — Organic Chemistry (Lecture), Bicol University.
+
+AI Tool Used:
+ChatGPT (OpenAI)
+
+
+2. SPECIFIC APPLICATIONS AND WORKFLOW
+
+We utilized DOE Workbench (Version 1.1) as our primary design-of-experiments application to construct the 2k full factorial designs, generate effect estimates, run ANOVA tables, inspect diagnostic plots, and export the required PNG charts and project files.
+
+In addition, we used ChatGPT strictly as a learning and editorial support tool in full compliance with the permitted uses outlined in Section 09 of the CHEM 13 activity guidelines:
+
+- Statistical and Software Description Clarification: We consulted ChatGPT to elaborate on and comprehensively explain the statistical outputs, diagnostic indicators, and terminology shown in DOE Workbench (such as predicted R², pure error vs. Lenth's method, hierarchy rules, Box–Cox power transformations, and the behavior of log-transformed terms when viewed in original units).
+
+- Template Layout and Wording Assistance: We used ChatGPT for suggestions on structuring our case-sheet template and refining the wording and formatting of our written panels so that all sections across the two-page sheets were clear, cohesive, and well-organized.
+
+
+3. INDEPENDENT VERIFICATION & ETHICAL COMPLIANCE
+
+In accordance with CHEM 13 academic integrity policies, all scientific interpretations, chemical reasoning, and final conclusions were written from our own understanding. ChatGPT was used solely for conceptual assistance and layout refinement. We did not ask the AI to analyze the case data for us, use external DOE software in place of DOE Workbench, or paste tool- or AI-generated interpretations as our conclusions.
+
+We independently built all four designs in DOE Workbench (Version 1.1) using random seed 1, verified every data entry and hand-checked calculation, and reviewed all numbers, equations, and organic chemistry explanations across the entire portfolio. We remain fully accountable for the accuracy of the submitted portfolio and project files, and in compliance with the DOE Workbench Terms of Use, we have excluded DOE_Workbench.html and our signed Terms of Use forms from our public GitHub repository.
